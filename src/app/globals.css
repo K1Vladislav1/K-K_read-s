@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@plugin './hero.ts';
+
 
 :root {
   --background: #ffffff;
@@ -18,9 +20,24 @@
     --foreground: #ededed;
   }
 }
+:root {
+  color-scheme: light dark;
+}
+
+html.light {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+  background-color: #fffbfb;
+  color: white;
+}
+
 
 body {
-  background: var(--background);
+  background-color: #E3F2FD; /* тот же цвет, что у футера */
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
